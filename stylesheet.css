@@ -80,6 +80,24 @@ a:focus {
   text-align: justify;
 }
 
+.hobbies h1 {
+  margin: 0 0 18px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.hobbies > p {
+  margin: 0 0 14px;
+  text-align: justify;
+}
+
+.hobbies ul,
+.hobbies ol {
+  margin: 0 0 14px;
+}
+
 .profile-photo {
   display: block;
   width: 100%;

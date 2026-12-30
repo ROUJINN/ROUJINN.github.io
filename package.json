@@ -1,0 +1,10 @@
+{
+  "name": "roujinn-github-io",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-hobbies.mjs"
+  },
+  "devDependencies": {
+    "marked": "^16.4.1"
+  }
+}
